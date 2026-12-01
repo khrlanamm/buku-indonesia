@@ -82,4 +82,4 @@ Data di `data/` dilepas ke domain publik dengan [CC0 1.0](data/LICENSE). Kode me
 
 Sebagian besar data berasal dari [Open Library](https://openlibrary.org), proyek Internet Archive. Hak cipta gambar sampul tetap milik pemiliknya.
 
-Dimulai dari katalog [Sabu Saku](https://sabusaku.web.app) oleh [Khoirul Anam](https://anamcode.space).
+Dimulai dari katalog [Sabu Saku](https://sabusaku.web.app) oleh [Khoirul Anam](https://khoirulanam.space).

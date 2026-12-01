@@ -146,4 +146,4 @@ The data in `data/` is dedicated to the public domain under [CC0 1.0](data/LICEN
 
 Most of the data comes from [Open Library](https://openlibrary.org), a project of the Internet Archive. Cover images stay the property of their owners.
 
-Started from the catalog of [Sabu Saku](https://sabusaku.web.app) by [Khoirul Anam](https://anamcode.space).
+Started from the catalog of [Sabu Saku](https://sabusaku.web.app) by [Khoirul Anam](https://khoirulanam.space).
